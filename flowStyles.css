@@ -1,0 +1,207 @@
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Flow Builder Changes <<<<<<<<<<<<<<<<<<<<<<<<<*/
+/*---------- Make the background Dark ----------*/
+builder_platform_interaction-canvas > .canvas, builder_platform_interaction-alc-canvas > .canvas {
+    background-color: #111 !important;
+    opacity: 1;
+    background-image: radial-gradient(rgb(0 0 0) 1.1px, rgb(53 53 53) 1.1px);
+    background-size: 20px 20px;
+}
+/*---------- Make the flow element labels round ----------*/
+builder_platform_interaction-node .text-container.slds-is-absolute {
+    border-radius: 1rem !important;
+    overflow: clip;
+}
+/*---------- Move Up the Icon Labels ----------*/
+.jtk-draggable.node-container > .text-container {
+    top: 50px;
+    max-width: 80px;
+    min-width: 80px;
+}
+/*---------- Make flow elements labels inverted colors and semi transparent ----------*/
+.jtk-draggable.node-container > .text-container.slds-is-absolute > div {
+    background-color: #000 !important;
+    color: #fff;
+    opacity: 0.7;
+}
+/*---------- Hide the Superfluous Labels ----------*/
+.jtk-draggable.node-container > .text-container.slds-is-absolute > .slds-truncate {
+    display: none;
+}
+
+/*---------- Endpoints ----------*/
+.end-point {
+    border-radius: 6px !important;
+    border: var(--lwc-borderWidthThick) solid rgb(0, 0, 0) !important;
+    background-color: #000 !important;
+    transform: rotate(45deg) !important;
+}
+/*---------- Drop Shadow Elements ----------*/
+builder_platform_interaction-node {
+    filter: drop-shadow(10px 10px 6px #00000088);
+}
+
+/*---------- Start Stuff ----------*/
+.start-node-box {
+    border: none;
+    background-color: transparent;
+    width: 300px;
+    background: linear-gradient(45deg, #ffffff, #d5f7ff);
+}
+.start-node-box.selected {
+    box-shadow: none;
+    outline: 3px Solid #ffffff77;
+    outline-offset: 12px;
+}
+.start-button > .slds-icon_container_circle {
+    border-radius: 0;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> NO TIPS  <<<<<<<<<<<<<<<<<<<<<<<<<*/
+.slds-docked-composer[role="dialog"] {
+    display: none !important;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Form Field Changes <<<<<<<<<<<<<<<<<<<<<<<<<*/
+/*---------- Make Config Modals Bigger ----------*/
+builder_platform_interaction-property-editor-container, builder_platform_interaction-text-template-editor { height: 100%; display: block;}
+div.modal-content, .bodyComponent { height: 100%;}
+builder_platform_interaction-text-template-editor > .slds-form.slds-form_compound.slds-p-around_small { height: 100%; display: flex; flex-direction: column;}
+
+
+/*---------- Make Text Areas Bigger ----------*/
+.property-input .slds-textarea {
+    min-height: 400px;
+}
+/*---------- Make Text Areas better spaced ----------*/
+textarea[name="Formula"] {
+    line-height: 1rem!important;
+}
+
+/*---------- formula buidler ----------*/
+.formulaBuilder .textarea-input {
+    min-height: 300px;
+}
+
+
+
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Auto Layout Changes <<<<<<<<<<<<<<<<<<<<<<<<<*/
+/*---------- Change Icon Text to white ----------*/
+builder_platform_interaction-focus-trap .text-element-type.slds-text-body_regular.slds-truncate, builder_platform_interaction-focus-trap .label-icon-container {
+    color: #fff;
+}
+
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Buttons <<<<<<<<<<<<<<<<<<<<<<<<<*/
+.fix_button-group-flexbox {
+    gap: 0.25rem;
+}
+.fix_button-group-flexbox .slds-button.slds-button_last.slds-button_last {
+    margin: 0;
+    border: none !important;
+    border-radius: 0.25rem !important;
+}
+
+/*---------- Change Button Colors ----------*/
+.rotate-icon-container { border-radius: 0rem; background-color: rgb(255 167 0);}
+.background-navy { background-color: rgb(0 140 221);}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> New Flow Select Type <<<<<<<<<<<<<<<<<<<<<<<<<*/
+.visual-picker-list { max-width: none!important;}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Modal Window <<<<<<<<<<<<<<<<<<<<<<<<<*/
+/*---------- Dark Mode ----------*/
+.uiModal--large .modal-container, .uiModal--medium .modal-container {
+    filter: invert(1) contrast(0.8) hue-rotate(180deg);
+}
+/*---------- Remove width constraints Large ----------*/
+.builder_platform_interactionPanelManagerWrapper .uiPanelManager2 .restrictWidthToSldsMedium .panel .modal-container {
+    max-width: none !important;
+}
+/*---------- Remove width constraints Medium ----------*/
+.uiModal--medium .modal-container {
+    width: 90% !important;
+    max-width: none !important;
+    padding: 20px 0 !important;
+}
+.modal-container.slds-modal__container > .modal-body {
+    flex-grow: 1 !important;
+}
+
+/*---------- Header ----------*/
+.modal-header {
+    padding:0.25rem;
+    font-weight: 700;
+}
+/*---------- Footer ----------*/
+.modal-header {
+    padding:0.25rem;
+    font-weight: 700;
+}
+builder_platform_interaction-property-editor-footer > .slds-grid.slds-grid--align-end {
+    justify-content: center;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Top Bars <<<<<<<<<<<<<<<<<<<<<<<<<*/
+/*---------- Invert ----------*/
+.slds-builder-header_container.slds-is-relative.toolbar-header-container {
+    filter: invert(1) contrast(0.8) hue-rotate(180deg);
+    z-index: 1;
+}
+/*---------- Top Bar ----------*/
+builder_platform_interaction-header > .slds-builder-header {
+    position: relative;
+    display: flex;
+    height: fit-content;
+    background: #aaa;
+    align-items: center;
+}
+/*---------- Weird Checkbox WTF ----------*/
+label.labeCheckboxScrollProd, input#overflow-checkbox {
+    top: 8px;
+}
+
+/*---------- bottom bar ----------*/
+builder_platform_interaction-toolbar > .slds-builder-toolbar {
+    display: flex;
+    padding: 0.25rem;
+    border-bottom: none;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Left Sidebar <<<<<<<<<<<<<<<<<<<<<<<<<*/
+builder_platform_interaction-left-panel > div.left-panel {
+    filter: invert(1) contrast(0.8) hue-rotate(180deg);
+    z-index: unset;
+}
+/*---------- Hide Link to app exchange ----------*/
+forcehelp-link-to-appexchange {
+    display: none !important;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> WARNING, Flow Icon Connectors<<<<<<<<<<<<<<<<<<*/
+path[fill="none"] {
+    stroke-width: 6;
+    opacity: 0.5;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Scrollbar <<<<<<<<<<<<<<<<<<<<<<<<<*/
+/* custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    background-color: #00000044!important;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+      background-color: #EEEEEEFF;
+      border-radius: 20px;
+      background-clip: content-box;
+      width: 20px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: #FFFFFFFF;
+  }

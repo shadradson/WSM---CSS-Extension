@@ -1,0 +1,127 @@
+{
+    "manifest_version": 3,
+    "name": "We Summit Mountains Styling",
+    "version": "0.1",
+    "description": "Will make Salesforce pages look like we summit mountains branding.",
+    "permissions": [
+        "scripting",
+        "activeTab",
+        "storage"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_title": "Click to open settings"
+    },
+    "options_page": "options.html",
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "resources/background.jpg",
+                "resources/MountainsCutoutforWebsite.png",
+                "resources/superbuttons.html",
+                "resources/WSM_LOGO_V2_Norm_TXT_Wht.svg",
+                "resources"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://*.force.com/lightning/setup/SetupOneHome*"
+            ],
+            "js": [
+                "setupOneHomeOverrides.js"
+            ],
+            "css": [
+                "setupOneHomeStyles.css"
+            ],
+            "run_at": "document_idle"
+        },
+        {
+            "matches": [
+                "https://login.salesforce.com/*",
+                "https://*.my.salesforce.com/?ec*",
+                "https://test.salesforce.com/*",
+                "https://*.my.salesforce.com/_ui/identity/verification*",
+                "https://*.my.salesforce.com/"
+            ],
+            "js": [
+                "loginOverrides.js"
+            ],
+            "css": [
+                "loginStyles.css"
+            ],
+            "run_at": "document_idle"
+        },
+        {
+            "matches": [
+                "https://*.force.com/builder_platform_interaction/flowBuilder.app*"
+            ],
+            "js": [
+                "flowOverrides.js"
+            ],
+            "css": [
+                "flowStyles.css"
+            ],
+            "run_at": "document_idle",
+            "all_frames": true
+        },
+        {
+            "matches": [
+                "https://*.lightning.force.com/*"
+            ],
+            "js": [
+                "flowOverrides.js"
+            ],
+            "run_at": "document_idle",
+            "all_frames": true
+        },
+        {
+            "matches": [
+                "https://*.force.com/lightning/setup*"
+            ],
+            "js": [
+                "setupOverride.js"
+            ],
+            "css": [
+                "setupStyles.css"
+            ],
+            "run_at": "document_idle"
+        },
+        {
+            "matches": [
+                "https://*.builder.salesforce-experience.com/sfsites/picasso/core/config*",
+                "https://*.live-preview.salesforce-experience.com/s*"
+            ],
+            "js": [
+                "deBuilderOverrides.js"
+            ],
+            "css": [
+                "deBuilderOverrides.css"
+            ],
+            "run_at": "document_idle"
+        },
+        {
+            "matches": [
+                "https://*.lightning.force.com/lightning/o*",
+                "https://*.lightning.force.com/lightning/page*",
+                "https://*.lightning.force.com/lightning/r*"
+            ],
+            "js": [
+                "appview.js"
+            ],
+            "css": [
+                "appview.css"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}

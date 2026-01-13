@@ -1,0 +1,98 @@
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Headers Smaller and less bwah <<<<<<<<<<<<<<<<<<<<<<<<<*/
+.slds-page-header {
+    padding: 0.5rem;
+    border-bottom: none;
+    background: var(--slds-g-color-neutral-base-95, var(--lwc-pageHeaderColorBackground,rgb(243, 243, 243)));
+    background-clip: padding-box;
+    box-shadow: none; 
+    border: none;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Scrollbar <<<<<<<<<<<<<<<<<<<<<<<<<*/
+::-webkit-scrollbar {
+    width: 12px !important;
+    padding: 0.25rem;
+  }
+  
+::-webkit-scrollbar-track {
+    background: transparent !important;        /* color of the tracking area */
+    padding: 2px !important;
+  }
+  
+::-webkit-scrollbar-thumb {
+    background-color: #000000 !important;    /* color of the scroll thumb */
+    border-radius: 20px !important;       /* roundness of the scroll thumb */
+  }
+
+  /*>>>>>>>>>>>>>>>>>>>>>>>>> Superbuttons <<<<<<<<<<<<<<<<<<<<<<<<<*/
+  .superbuttons-outer {
+    background-image: radial-gradient(rgb(0 0 0) 1.1px, rgb(53 53 53) 1.1px);
+    background-size: 20px 20px;
+    border-radius: 0.25rem;
+    padding: 0.25rem;
+}
+
+  .superbuttons-body {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.5rem;
+}
+
+.superbuttons-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  opacity: 0.8;
+}
+
+.superbutton {
+  border: 3px solid #777;
+  border-radius: 1rem;
+  background-color: #eee;
+  flex-grow: 1;
+  flex-basis: 0;
+  min-width: fit-content;
+  transition: 0.2s;
+}
+.superbutton:hover {
+  background-color: #ddd;
+  transform: scale(1.025);
+}
+
+.superbutton > a {
+  padding: 0.5rem 1rem;
+  width: 100%;
+  height: 100%;
+  display: block;
+  color: #000;
+  font-weight: 700;
+  text-decoration: none !important;
+  text-align: center;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Page Header Smaller <<<<<<<<<<<<<<<<<<<<<<<<<*/
+.slds-page-header { padding: 0.25rem; border-bottom: none; border-radius: var(--lwc-pageHeaderBorderRadius,0.25rem); background: #000; background-clip: padding-box; box-shadow: none; border: none;}
+.slds-page-header > .uiBlock.overflow, .slds-page-header > .uiBlock.overflow>.bBody { overflow: visible; display: flex; flex-direction: row; justify-content: center; align-items: center;}
+.slds-page-header > .uiBlock.overflow > .uiBlock.overflow>.bLeft { float: none; display: flex; align-items: center; color: #fff;}
+.slds-page-header .setup-icon { padding: 1px; color: #fff; background-color: transparent;}
+
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Dark Modes <<<<<<<<<<<<<<<<<<<<<<<<<*/
+/*---------- Left Bar ----------
+.navexConsoleTabset>.split.isSetupApp>.split-left {
+  filter: invert(1) hue-rotate(180deg);
+}
+/*---------- right bar ----------
+.navexConsoleTabset>.split.isSetupApp>.split-right {
+  filter: invert(1) hue-rotate(180deg);
+}
+/*---------- SLDS global header ----------
+.slds-global-header {
+  background: rgb(45 45 45);
+}
+
+/*---------- Page Title Banner ----------
+.slds-page-header.branding-setup.onesetupSetupHeader {
+  filter: invert(1) hue-rotate(180deg);
+}
+  */

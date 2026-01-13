@@ -1,0 +1,19 @@
+.slds-modal__container {
+    max-width: none !important;
+    width: 80vw !important;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Make RTF Bigger <<<<<<<<<<<<<<<<<<<<<<*/
+/*---------- Wider on screen ----------*/
+lightning-input-rich-text > div[role="group"] {
+    display: flex;
+    flex-direction: column;
+}
+lightning-input-rich-text > div > .slds-form-element__control {
+    padding: 0 !important;
+}
+
+/*---------- Height Content Higher ----------*/
+.ql-editor.slds-rich-text-area__content.slds-grow.slds-g-color-neutral-base-10 {
+    max-height: 50rem;
+}

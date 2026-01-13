@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>We Summit Mountains - Better Salesforce Extension Settings</title>
+    <script defer src="options.js"></script>
+</head>
+<body>
+    <h1>Extension Settings</h1>
+
+    <h2>Flow Options</h2>
+    <form id="flow_path_line_style">
+        <h3>Flow Path Connector Render Settings</h3>
+        <input type="radio" id="default" name="line_type" value="default">
+        <label for="html">Default Flow Style</label><br>
+        <input type="radio" id="soft" name="line_type" value="soft">
+        <label for="css">Soft Curves</label><br>
+        <input type="radio" id="straight" name="line_type" value="straight">
+        <label for="css">Straight Lines</label><br>
+      </form>
+    <br>
+    <label>
+        <input type="checkbox" id="dark_mode">
+        Dark Mode
+    </label>
+    <br>
+    <label>
+        Line Thickness:
+        <input type="text" id="line_thickness">
+    </label>
+
+    <h2>One Setup Options</h2>
+    <label>
+        <input type="checkbox" id="fast_buttons">
+        Enable Fast Buttons
+    </label>
+    <br>
+
+    <h3>Fast Buttons List</h3>
+    <ul id="fast_buttons_list"></ul>
+    
+    <button id="save">Save Settings</button>
+</body>
+</html>

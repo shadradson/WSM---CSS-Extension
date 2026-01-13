@@ -1,0 +1,61 @@
+{
+    "settings": {
+        "user_settings": {
+            "flow_options": {
+                "straight_lines": true,
+                "dark_mode": true,
+                "line_thickness": "4px"
+            },
+            "one_setup_options": {
+                "fast_buttons": true,
+                "fast_buttons_options": [
+                    {
+                        "order": 1,
+                        "label": "Flows",
+                        "url": "/setup/flows"
+                    },
+                    {
+                        "order": 2,
+                        "label": "Profiles",
+                        "url": "/setup/profiles"
+                    }
+                ],
+                "fast_button_sections": [
+                    {
+                        "section_name": "Salesforce Object Lists"
+                    }
+                ]
+            }
+        },
+        "default_settings": {
+            "flow_options": {
+                "straight_lines": true,
+                "dark_mode": true,
+                "line_thickness": "4px"
+            },
+            "one_setup_options": {
+                "fast_buttons": true,
+                "fast_buttons_options": [
+                    {
+                        "order": 1,
+                        "label": "Flows",
+                        "url": "/setup/flows"
+                    },
+                    {
+                        "order": 2,
+                        "label": "Profiles",
+                        "url": "/setup/profiles"
+                    }
+                ],
+                "fast_button_sections": [
+                    {
+                        "section_name": "Salesforce Object Lists"
+                    }
+                ]
+            }
+        },
+    },
+    "other": {
+        "user_name": ""
+    }
+}

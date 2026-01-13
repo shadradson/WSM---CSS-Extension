@@ -1,0 +1,25 @@
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Headers Smaller and less bwah <<<<<<<<<<<<<<<<<<<<<<<<<*/
+.slds-page-header {
+    padding: 0.5rem;
+    border-bottom: none;
+    background: var(--slds-g-color-neutral-base-95, var(--lwc-pageHeaderColorBackground,rgb(243, 243, 243)));
+    background-clip: padding-box;
+    box-shadow: none; 
+    border: none;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> Scrollbar <<<<<<<<<<<<<<<<<<<<<<<<<*/
+::-webkit-scrollbar {
+    width: 12px !important;
+    padding: 0.25rem;
+  }
+  
+::-webkit-scrollbar-track {
+    background: transparent !important;        /* color of the tracking area */
+    padding: 2px !important;
+  }
+  
+::-webkit-scrollbar-thumb {
+    background-color: #aaa !important;    /* color of the scroll thumb */
+    border-radius: 20px !important;       /* roundness of the scroll thumb */
+  }

@@ -1,0 +1,194 @@
+#right,
+#gidr-scoped-notification {
+    width: 0px !important;
+    visibility: collapse;
+    display: none !important;
+}
+
+#left {
+    width: 100%;
+    display: block !important;
+    position: absolute;
+    z-index: 3;
+}
+
+#header {
+    max-width: 600px !important;
+    width: -webkit-fill-available;
+    align-self: flex-end !important;
+    min-width: 400px !important;
+    border: none !important;
+    padding: 1rem !important;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+#signup {
+    display: none !important;
+}
+
+body {
+    background-size: cover;
+    background-position: center;
+    background: linear-gradient(90deg, #ffebdf, #9fafc766, #abc9e5) !important;
+    display: flex !important;
+}
+
+#content,
+.wrapper .container {
+    max-width: 600px !important;
+    align-self: flex-end !important;
+    min-width: 400px !important;
+    box-shadow: rgb(249 249 249 / 27%) 1px 1px 1px inset, rgb(1 103 109 / 24%) 10px 10px 10px, -10px -10px 10px #ffffff77 !important;
+    border-radius: 0.5rem !important;
+    background: #ffffff22 !important;
+    border-width: initial !important;
+    border-style: none !important;
+    border-color: initial !important;
+    border-image: initial !important;
+    padding: 1rem !important;
+}
+
+.loginError {
+    color: #0A1C2E !important;
+    margin-bottom: 14px;
+    font-size: 12px;
+    font-weight: 700;
+    background: #fff;
+    text-transform: UPPERCASE;
+    letter-spacing: 2px;
+    border-radius: 0.25rem;
+    opacity: 0.5;
+    margin-bottom: 14px;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+
+#main {
+    overflow: auto !important;
+    padding-bottom: 0 !important;
+    height: 100vh !important;
+    display: flex !important;
+    align-items: stretch;
+    align-content: stretch;
+    flex-direction: column;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+
+/*---------- This is the injected image so that you can mix blend mode this crap ----------*/
+img#backgroundoverlay {
+    bottom: 0;
+    width: 100vw;
+    mix-blend-mode: luminosity;
+    position: absolute;
+}
+
+#wrapper {
+    height: -webkit-fill-available !important;
+    width: -webkit-fill-available !important;
+    padding: 0px !important;
+    max-width: none !important;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    position: absolute;
+    z-index: 3;
+}
+
+.label {
+    font-size: 0.75rem !important;
+    color: #0A1C2E !important;
+}
+
+input#username,
+input#password {
+    border: none !important;
+    border-radius: 0.25rem !important;
+    background-color: #f3f9ff !important;
+}
+
+.loginError {
+    color: #0A1C2E;
+}
+
+.scrollable {
+    background-color: #d2c2b5;
+}
+
+.bt>a {
+    color: #0A1C2E;
+}
+
+.primary {
+    background-color: #234261 !important;
+    font-size: 1rem !important;
+    color: #fff !important;
+    transition: 0.2s;
+    border-radius: 0.25rem !important;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.primary:hover,
+.primary:active {
+
+    background-color: #396c9f !important;
+    border-radius: 2rem;
+}
+
+/*---------- Center Log in with email button text ----------*/
+#gidr-email-log-in-button {
+    text-align: center !important;
+}
+
+.standard_logo {
+    visibility: collapse;
+}
+
+.standard_logo_wrapper {
+    width: 100% !important;
+    background-image: URL('https://wesummitmountains1.file.force.com/servlet/servlet.ImageServer?id=015TP000002tNfZ&oid=00DHs000000QWEF&lastMod=1715283026000') !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    margin-bottom: 0.5rem;
+    height: 200px !important;
+    background-position: center !important;
+    mix-blend-mode: soft-light;
+    display: none !important;
+}
+
+/*>>>>>>>>>>>>>>>>>>>>>>>>> My Footer <<<<<<<<<<<<<<<<<<<<<<<<<*/
+div#outerfooterdiv {
+    position: absolute;
+    height: 100vh;
+    width: 100vw;
+    
+}
+div#footerlogo {
+    background: #000;
+    padding: 0.25rem 1.5rem;
+    border-radius: 4rem;
+}
+
+div#innerfooterdiv {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    width: -webkit-fill-available;
+    justify-content: center;
+    padding: 2rem 0;
+    background: radial-gradient(#ffffff45 1.5px, #e5e5f700 1.5px);
+    background-size: 20px 20px;
+    z-index: 4;
+    mix-blend-mode: lighten;
+}
+
+
+#footer {
+    display: none !important;
+}
